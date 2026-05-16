@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>FIFA 18 Companion</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+FIFA 18 COMPANION
+</h1>
+
+<button onclick="abrirNovaCarreira()">
+Nova Carreira
+</button>
+
+<button onclick="abrirCarregarCarreira()">
+Carregar Carreira
+</button>
+
+<button onclick="abrirHistorico()">
+Histórico
+</button>
+
+</div>
+
+<!-- NOVA CARREIRA -->
+
+<div id="novaCarreira"
+style="display:none;">
+
+<h2>
+Nova Carreira
+</h2>
+
+<div id="temporadasContainer">
+
+<div class="temporada-card">
+
+<select class="tipo">
+
+<option>Técnico</option>
+
+<option>Jogador</option>
+
+</select>
+
+<input type="text"
+class="nome"
+placeholder="Nome">
+
+<input type="text"
+class="temporada"
+placeholder="Temporada">
+
+<div class="topo-card">
+
+<select
+class="time"
+onchange="atualizarEscudo()">
+
+<option value="">
+Escolha um Time
+</option>
+
+<option>Santos</option>
+<option>São Paulo</option>
+<option>Palmeiras</option>
+<option>Cruzeiro</option>
+<option>Fluminense</option>
+
+</select>
+
+<img
+id="escudoAtual"
+class="escudo">
+
+</div>
+
+<input type="text"
+class="orcamento"
+placeholder="Orçamento Inicial">
+
+<input type="text"
+class="titulos"
+placeholder="Títulos">
+
+</div>
+
+</div>
+
+<button onclick="adicionarTemporada()">
++ Nova Temporada
+</button>
+
+<button onclick="salvarCarreira()">
+Salvar Carreira
+</button>
+
+<button onclick="voltarMenu()">
+Voltar
+</button>
+
+</div>
+
+<!-- CARREGAR -->
+
+<div id="carregarCarreira"
+style="display:none;">
+
+<h2>
+Carregar Carreira
+</h2>
+
+<div id="listaCarreiras">
+</div>
+
+<button onclick="voltarMenu()">
+Voltar
+</button>
+
+</div>
+
+<!-- HISTÓRICO -->
+
+<div id="historico"
+style="display:none;">
+
+<h2>
+Histórico
+</h2>
+
+<div id="listaHistorico">
+</div>
+
+<button onclick="voltarMenu()">
+Voltar
+</button>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
